@@ -6,8 +6,5 @@ __pycache__/
 # Virtualenv
 .venv/
 
-# CSV output
-vermont_legislators_*.csv
-
 # macOS
 .DS_Store
