@@ -85,7 +85,7 @@
     "Email": "fmcfaun@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "97 Sunset Rd., Barre Town, VT 05641",
-    "Committees": "House Committee on Health Care , Vice Chair; House Discrimination Prevention Panel; Joint Legislative Justice Oversight Committee"
+    "Committees": ""
   },
   {
     "Name": "Michael Mrowicki",
@@ -114,11 +114,11 @@
     "Role": "Representative",
     "District": "Orleans-Lamoille",
     "Party": "Republican",
-    "Seat Number": "112",
+    "Seat Number": "111",
     "Email": "mhigley@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "P.O. Box 10, Lowell, VT 05847",
-    "Committees": "House Committee on Ways and Means; Legislative Committee on Administrative Rules (LCAR); County and Regional Governance Study Committee"
+    "Committees": "House Committee on Ways and Means; House Rules Committee , ex officio; Legislative Committee on Administrative Rules (LCAR); County and Regional Governance Study Committee"
   },
   {
     "Name": "Thomas Stevens",
@@ -143,7 +143,7 @@
     "Committees": "House Committee on Transportation; House Sexual Harassment Prevention Panel , Chair; Legislative Advisory Committee on the State House"
   },
   {
-    "Name": "John L. Bartholomew",
+    "Name": "John Bartholomew",
     "Role": "Representative",
     "District": "Windsor-1",
     "Party": "Democrat",
@@ -151,14 +151,14 @@
     "Email": "jbartholomew@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633-5301",
-    "Committees": "House Committee on Environment; House Rules Committee; Canvassing Committee; Board of Trustees of University of Vermont and State Agricultural College"
+    "Committees": "House Committee on Agriculture, Food Resiliency, and Forestry , Vice Chair; House Rules Committee; Canvassing Committee; Board of Trustees of University of Vermont and State Agricultural College"
   },
   {
     "Name": "Thomas Burditt",
     "Role": "Representative",
     "District": "Rutland-2",
     "Party": "Republican",
-    "Seat Number": "115",
+    "Seat Number": "112",
     "Email": "tburditt@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "1118 Clarendon Ave., West Rutland, VT 05777",
@@ -169,7 +169,7 @@
     "Role": "Representative",
     "District": "Windsor-6",
     "Party": "Democrat",
-    "Seat Number": "10",
+    "Seat Number": "89",
     "Email": "kchristie@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "682 Christian St., White River Jct., VT 05001",
@@ -195,7 +195,7 @@
     "Email": "mfeltus@leg.state.vt.us",
     "Phone": "(802) 626-9516",
     "Mailing Address": "P.O. Box 963, Lyndonville, VT 05851",
-    "Committees": "House Committee on Ways and Means; House Rules Committee; Canvassing Committee"
+    "Committees": "House Committee on Appropriations , Vice Chair; House Rules Committee; Canvassing Committee; Joint Fiscal Committee"
   },
   {
     "Name": "Barbara Rachelson",
@@ -239,7 +239,7 @@
     "Email": "pmccoy@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633-5301",
-    "Committees": "House Committee on Transportation; House Rules Committee , ex officio; Joint Rules Committee"
+    "Committees": "House Committee on Transportation; House Rules Committee , ex officio; Joint Legislative Management Committee; Joint Rules Committee"
   },
   {
     "Name": "Amy Sheldon",
@@ -272,7 +272,7 @@
     "Email": "twood@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633-5301",
-    "Committees": "House Committee on Human Services , Chair; Health Reform Oversight Committee , ex officio; Joint Fiscal Committee; Joint Legislative Justice Oversight Committee; Joint Legislative Management Committee; Special Committee on Capitol Complex Flood Recovery , ex officio; Special Committee on State House Improvements , ex officio"
+    "Committees": "House Committee on Human Services , Chair; Health Reform Oversight Committee , ex officio; Joint Fiscal Committee; Joint Legislative Justice Oversight Committee; Joint Legislative Management Committee; Special Committee on Capitol Complex Flood Recovery , ex officio; Special Committee on State House Improvements , ex officio; Vermont Council on Interstate Juvenile Supervision"
   },
   {
     "Name": "Robin Scheu",
@@ -404,7 +404,7 @@
     "Email": "jharrison@leg.state.vt.us",
     "Phone": "(802) 236-3001",
     "Mailing Address": "75 Lazy Acres Rd., No. Chittenden, VT 05763",
-    "Committees": "House Committee on Appropriations , Vice Chair; Joint Fiscal Committee; Special Committee on Capitol Complex Flood Recovery , ex officio"
+    "Committees": ""
   },
   {
     "Name": "Matthew Birong",
@@ -470,7 +470,7 @@
     "Email": "rhooper@leg.state.vt.us",
     "Phone": "(802) 363-5842",
     "Mailing Address": "115 State St., Montpelier, VT 05633-5301",
-    "Committees": "House Committee on Government Operations and Military Affairs"
+    "Committees": ""
   },
   {
     "Name": "Sarah \"Sarita\" Austin",
@@ -492,7 +492,7 @@
     "Email": "ctoof@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633-5301",
-    "Committees": "House Committee on Education; House Rules Committee , ex officio; Joint Legislative Management Committee; Special Committee on State House Improvements , ex officio"
+    "Committees": ""
   },
   {
     "Name": "James Gregoire",
@@ -502,7 +502,7 @@
     "Seat Number": "120",
     "Email": "jgregoire@leg.state.vt.us",
     "Phone": "(802) 828-2228",
-    "Mailing Address": "4668 Vt. Route 36, Fairfield, VT 05455",
+    "Mailing Address": "115 State Street, Montpelier, VT 05633",
     "Committees": "House Committee on Corrections and Institutions , Vice Chair; Legislative Advisory Committee on the State House"
   },
   {
@@ -514,7 +514,7 @@
     "Email": "lmorgan@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "23 Morgan Rd., Milton, VT 05468",
-    "Committees": "House Committee on Agriculture, Food Resiliency, and Forestry , Ranking Member"
+    "Committees": "House Committee on Education"
   },
   {
     "Name": "Woodman Page",
@@ -525,7 +525,7 @@
     "Email": "wpage@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633-5301",
-    "Committees": "House Committee on Health Care; Canvassing Committee; Vermont Veterans' Memorial Cemetery Advisory Board"
+    "Committees": "House Committee on Ways and Means; Canvassing Committee; Vermont Veterans' Memorial Cemetery Advisory Board"
   },
   {
     "Name": "Kenneth Goslant",
@@ -675,7 +675,7 @@
     "Role": "Representative",
     "District": "Bennington-5",
     "Party": "Democrat",
-    "Seat Number": "123",
+    "Seat Number": "81",
     "Email": "mnigro@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633-5301",
@@ -763,7 +763,7 @@
     "Role": "Representative",
     "District": "Franklin-4",
     "Party": "Republican",
-    "Seat Number": "119",
+    "Seat Number": "72",
     "Email": "mwalker@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St, Montpelier, VT 05633",
@@ -1042,7 +1042,7 @@
     "Email": "abartley@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633",
-    "Committees": "House Committee on General and Housing , Vice Chair; Canvassing Committee; Advisory Council on Child Poverty and Strengthening Families; Basic Needs Budget Technical Advisory Committee"
+    "Committees": "House Committee on General and Housing , Vice Chair; House Ethics Panel; Canvassing Committee; Advisory Council on Child Poverty and Strengthening Families; Basic Needs Budget Technical Advisory Committee"
   },
   {
     "Name": "Leonora Dodge",
@@ -1064,7 +1064,7 @@
     "Email": "dberbeco@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633",
-    "Committees": "House Committee on Health Care , Ranking Member; House Discrimination Prevention Panel"
+    "Committees": "House Committee on Health Care , Vice Chair; House Discrimination Prevention Panel"
   },
   {
     "Name": "Troy Headrick",
@@ -1130,7 +1130,7 @@
     "Email": "cataylor@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633",
-    "Committees": "House Committee on Education , Vice Chair; House Ethics Panel"
+    "Committees": ""
   },
   {
     "Name": "Kate Logan",
@@ -1152,7 +1152,7 @@
     "Email": "bquimby@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633",
-    "Committees": "House Committee on Education; House Sexual Harassment Prevention Panel; School District Redistricting Task Force"
+    "Committees": "House Committee on Education , Vice Chair; House Sexual Harassment Prevention Panel; School District Redistricting Task Force"
   },
   {
     "Name": "Abbey Duke",
@@ -1240,7 +1240,7 @@
     "Email": "spinsonault@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St, Montpelier, VT 05633",
-    "Committees": "House Committee on Government Operations and Military Affairs; Canvassing Committee"
+    "Committees": "House Committee on Government Operations and Military Affairs; House Discrimination Prevention Panel; Canvassing Committee"
   },
   {
     "Name": "Debra Powers",
@@ -1438,7 +1438,7 @@
     "Email": "rnelson@leg.state.vt.us",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St, Montpelier, VT 05633",
-    "Committees": "House Committee on Agriculture, Food Resiliency, and Forestry"
+    "Committees": "House Committee on Agriculture, Food Resiliency, and Forestry , Ranking Member"
   },
   {
     "Name": "Kenneth \"Ken\" Wells",
@@ -1665,22 +1665,77 @@
     "Role": "Representative",
     "District": "Addison-4",
     "Party": "Democrat",
-    "Seat Number": "0",
+    "Seat Number": "123",
     "Email": "Karen.Lueders@vtleg.gov",
     "Phone": "(802) 828-2228",
     "Mailing Address": "115 State St., Montpelier, VT 05633",
-    "Committees": ""
+    "Committees": "House Committee on Health Care"
   },
   {
     "Name": "Michael Hoyt",
     "Role": "Representative",
     "District": "Windsor-4",
     "Party": "Democrat",
-    "Seat Number": "0",
+    "Seat Number": "10",
     "Email": "Michael.Hoyt@vtleg.gov",
     "Phone": "(802) 828-2228",
     "Mailing Address": "",
-    "Committees": ""
+    "Committees": "House Committee on Environment"
+  },
+  {
+    "Name": "Valorie Taylor",
+    "Role": "Representative",
+    "District": "Rutland-11",
+    "Party": "Republican",
+    "Seat Number": "119",
+    "Email": "valorie.taylor@vtleg.gov",
+    "Phone": "(802) 828-2228",
+    "Mailing Address": "115 State St., Montpelier, VT 05633",
+    "Committees": "House Committee on Health Care , Ranking Member; Joint Legislative Justice Oversight Committee"
+  },
+  {
+    "Name": "Jack Brigham",
+    "Role": "Representative",
+    "District": "Franklin-8",
+    "Party": "Republican",
+    "Seat Number": "115",
+    "Email": "John.Brigham@vtleg.gov",
+    "Phone": "(802) 828-2228",
+    "Mailing Address": "115 State Street, Montpelier, VT 05633",
+    "Committees": "House Committee on Agriculture, Food Resiliency, and Forestry"
+  },
+  {
+    "Name": "Kumulia \"Kase\" Long",
+    "Role": "Representative",
+    "District": "Chittenden-Franklin",
+    "Party": "Republican",
+    "Seat Number": "114",
+    "Email": "Kumulia.Long@vtleg.gov",
+    "Phone": "(802) 828-2228",
+    "Mailing Address": "115 State St., Montpelier, VT 05633",
+    "Committees": "House Committee on Education"
+  },
+  {
+    "Name": "David Soucy",
+    "Role": "Representative",
+    "District": "Washington-Orange",
+    "Party": "Republican",
+    "Seat Number": "5",
+    "Email": "",
+    "Phone": "(802) 828-2228",
+    "Mailing Address": "115 State St., Montpelier, VT 05633",
+    "Committees": "House Committee on Health Care"
+  },
+  {
+    "Name": "Kevin Scully",
+    "Role": "Representative",
+    "District": "Chittenden-18",
+    "Party": "Democrat",
+    "Seat Number": "98",
+    "Email": "Kevin.Scully@vtleg.gov",
+    "Phone": "(802) 828-2228",
+    "Mailing Address": "115 State St., Montpelier, VT 05633",
+    "Committees": "House Committee on Government Operations and Military Affairs"
   },
   {
     "Name": "Ann Cummings",
@@ -2021,6 +2076,17 @@
     "Email": "John.Morley@vtleg.gov",
     "Phone": "(   )    -",
     "Mailing Address": "",
-    "Committees": ""
+    "Committees": "Senate Committee on Government Operations , Clerk; Senate Committee on Health and Welfare , Clerk"
+  },
+  {
+    "Name": "John Benson",
+    "Role": "Senator",
+    "District": "Orange District",
+    "Party": "Republican",
+    "Seat Number": "4",
+    "Email": "John.Benson@vtleg.gov",
+    "Phone": "(   )    -",
+    "Mailing Address": "",
+    "Committees": "Senate Committee on Health and Welfare; Senate Committee on Institutions , Clerk"
   }
 ]
